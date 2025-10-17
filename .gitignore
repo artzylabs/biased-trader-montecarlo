@@ -1,0 +1,38 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# IDE and editor folders
+.vscode/
+.idea/
+*.swp
+
+# macOS / Windows system files
+.DS_Store
+Thumbs.db
+
+# Jupyter / IPython checkpoints
+.ipynb_checkpoints/
+
+# Temporary data
+*.csv
+*.tmp
+*.log
+
+# Distribution / build files
+build/
+dist/
+*.egg-info/
+
+# Test / coverage artifacts
+.coverage
+htmlcov/
+.cache/

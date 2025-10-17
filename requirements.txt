@@ -1,0 +1,7 @@
+# Core dependencies
+numpy>=1.25
+pandas>=2.0
+matplotlib>=3.7
+
+# Optional (for running tests)
+pytest>=7.4
